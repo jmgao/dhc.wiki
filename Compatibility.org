@@ -1,4 +1,4 @@
-| Game |  Bitnesss | DirectInput  | Xinput | Current status |
-| Melty Blood | 32 | dinput8.dll | no | Crashes after DirectInput8::CreateDevice(GUID_SysKeyboard) fails |
-| Guilty Gear Xrd Rev 2 | 32 |  dinput8.dll | ? | Crashes after DirectInput8::CreateDevice(GUID_SysMouse) fails |
-| Marvel vs Capcom Infinite | 64 | dinput8.dll | xinput1_3.dll | Gets to menu screen successfully |
+| Game (Bitness) | DirectInput  | Xinput | Current status |
+| Melty Blood (32) | dinput8.dll | no | Crashes after DirectInput8::CreateDevice(GUID_SysKeyboard) fails |
+| Guilty Gear Xrd Rev 2 (32) |  dinput8.dll | ? | Crashes after DirectInput8::CreateDevice(GUID_SysMouse) fails |
+| Marvel vs Capcom Infinite (64) | dinput8.dll | xinput1_3.dll | Gets to menu screen successfully |
