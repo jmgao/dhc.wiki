@@ -1,4 +1,7 @@
-| Game (Bitness) | DirectInput  | Xinput | Current status |
-| Melty Blood (32) | dinput8.dll | no | Crashes after DirectInput8::CreateDevice(GUID_SysKeyboard) fails |
-| Guilty Gear Xrd Rev 2 (32) |  dinput8.dll | ? | Crashes after DirectInput8::CreateDevice(GUID_SysMouse) fails |
-| Marvel vs Capcom Infinite (64) | dinput8.dll | xinput1_3.dll | Gets to menu screen successfully |
+| Game | Architecture | Current status |
+| UNDER NIGHT IN-BIRTH Exe:Late[st] | x86_64 | Works |
+| Guilty Gear Xrd Rev 2 (32) | i686 | Works |
+| Melty Blood | i686 | Works |
+| Street Fighter IV | i686 | Crashes due to unimplemented EnumEffects |
+| Street Fighter V | x86_64 | "Works" (XInput is currently unimplemented, so no inputs) |
+
