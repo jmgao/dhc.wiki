@@ -5,3 +5,10 @@
 | Street Fighter IV | i686 | Crashes due to unimplemented EnumEffects |
 | Street Fighter V | x86_64 | "Works" (XInput is currently unimplemented, so no inputs) |
 
+**** Tested controllers
+ - DualShock 4
+ - XBox 360 Wired Controller
+ - Mad Catz Xbox 360 Street Fighter IV FightStick TE
+ - EightArc Fusion
+ - Hori Real Arcade Pro 4 Kai
+ - Razer Panthera
