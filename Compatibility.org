@@ -1,6 +1,6 @@
 | Game | Architecture | Current status |
 | UNDER NIGHT IN-BIRTH Exe:Late[st] | x86_64 | Works |
-| Guilty Gear Xrd Rev 2 (32) | i686 | Works |
+| Guilty Gear Xrd Rev 2 | i686 | Works |
 | Melty Blood | i686 | Works |
 | Street Fighter IV | i686 | Crashes due to unimplemented EnumEffects |
 | Street Fighter V | x86_64 | "Works" (XInput is currently unimplemented, so no inputs) |
