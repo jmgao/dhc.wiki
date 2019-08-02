@@ -1,5 +1,5 @@
 | *Game* | *Architecture* | *Current status* |
-| UNDER NIGHT IN-BIRTH Exe:Late[st] | x86_64 | Works |
+| UNDER NIGHT IN-BIRTH Exe:Late[st] | i686 | Works |
 | Guilty Gear Xrd Rev 2 | i686 | Works |
 | Melty Blood | i686 | Works |
 | Street Fighter IV | i686 | Crashes due to unimplemented EnumEffects |
