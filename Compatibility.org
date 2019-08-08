@@ -4,8 +4,8 @@
 | Melty Blood | i686 | Works |
 | BlazBlue Centralfiction | i686 | Works |
 | Ultimate Marvel vs Capcom 3| x86_64 | Works |
-| Street Fighter IV | i686 | Crashes due to unimplemented EnumEffects |
-| Street Fighter V | x86_64 | "Works" (XInput is currently unimplemented, so no inputs) |
+| Street Fighter IV | i686 | Works |
+| Street Fighter V | x86_64 | Works |
 
 **** Tested controllers
  - DualShock 4
