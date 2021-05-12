@@ -5,7 +5,7 @@
 | BlazBlue Centralfiction | i686 | Works |
 | Ultimate Marvel vs Capcom 3| x86_64 | Works |
 | Street Fighter IV | i686 | Works |
-| Street Fighter V | x86_64 | Works |
+| Street Fighter V | x86_64 | Broken |
 
 **** Tested controllers
  - DualShock 4
