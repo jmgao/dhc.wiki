@@ -6,6 +6,7 @@
 | Ultimate Marvel vs Capcom 3| x86_64 | Works |
 | Street Fighter IV | i686 | Works |
 | Street Fighter V | x86_64 | Broken |
+| Guilty Gear Strive | x86_64 | Somewhat broken, controller 1 detected as a keyboard, which prevents button binding |
 
 **** Tested controllers
  - DualShock 4
